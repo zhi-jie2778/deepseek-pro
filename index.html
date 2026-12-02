@@ -1,1 +1,94 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="DS Pro"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png"><title>DeepSeek Pro</title><meta content="0.1.4" name="application-version"><script defer src="static/js/main.e65afaea.js"></script><link href="static/css/main.f1045e1c.css" rel="stylesheet"></head><body><div id="root"></div></body></html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="DS Pro"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png"><title>DeepSeek Pro</title><style>
+      /* 首屏骨架：JS 起来之前先给个结构，避免白屏 */
+      #root:empty {
+        display: block;
+      }
+      .sk {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        padding: 0 16px env(safe-area-inset-bottom);
+        box-sizing: border-box;
+        background: #fff;
+      }
+      @media (prefers-color-scheme: dark) {
+        .sk {
+          background: #0f1115;
+        }
+        .sk i {
+          background: rgba(255, 255, 255, 0.08);
+        }
+      }
+      .sk i {
+        display: block;
+        border-radius: 6px;
+        background: rgba(0, 0, 0, 0.06);
+        animation: sk-pulse 1.4s ease-in-out infinite;
+      }
+      .sk-top {
+        display: flex;
+        align-items: center;
+        height: 52px;
+      }
+      .sk-top i {
+        width: 120px;
+        height: 14px;
+      }
+      .sk-main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 14px;
+      }
+      .sk-main i:first-child {
+        width: 190px;
+        height: 26px;
+        margin-bottom: 10px;
+      }
+      .sk-main i {
+        width: 100%;
+        height: 56px;
+        border-radius: 12px;
+      }
+      .sk-main i:nth-child(2) {
+        width: 62%;
+        height: 44px;
+      }
+      .sk-main i:nth-child(3) {
+        width: 48%;
+        height: 44px;
+      }
+      .sk-input {
+        flex: none;
+        height: 96px;
+        margin-bottom: 12px;
+        border-radius: 22px;
+        border: 1px solid rgba(0, 0, 0, 0.06);
+      }
+      @media (prefers-color-scheme: dark) {
+        .sk-input {
+          border-color: rgba(255, 255, 255, 0.1);
+        }
+      }
+      @keyframes sk-pulse {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.55;
+        }
+      }
+    </style><meta content="0.1.4" name="application-version"><script defer src="static/js/main.4fd0f829.js"></script><link href="static/css/main.6aa813a7.css" rel="stylesheet"></head><body><div id="root">
+      <div class="sk" aria-hidden="true">
+        <div class="sk-top"><i></i></div>
+        <div class="sk-main">
+          <i></i>
+          <i></i>
+          <i></i>
+        </div>
+        <div class="sk-input"></div>
+      </div>
+    </div></body></html>
